@@ -4,10 +4,10 @@
 
 >gitbook 是用 nodejs 写的命令行程序， 安装需要使用 npm 工具，运行需要 nodejs，各平台安装方法不一一赘述，下面介绍 Ubuntu Linux下的安装方法，有些平台将 nodejs 和其包管理 npm 集合在一起，仅需要安装 nodejs即可。
 
-    * 安装nodejs
-    [各平台安装指令](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
-    * 安装gitbook
-    `sudo npm install gitbook-cli -g`
+* 安装nodejs
+[各平台安装指令](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager)
+* 安装gitbook
+`sudo npm install gitbook-cli -g`
 
 ## 下载
 
