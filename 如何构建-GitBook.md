@@ -11,7 +11,7 @@
 
 ## 下载
 
-    $ git clone https://github.com/tinyclub/elinux.git && cd elinux/
+    $ git clone git@github.com:HackTec/Effective-Python.git && cd zh/
 
 ## 构建 GitBook
 
